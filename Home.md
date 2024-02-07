@@ -4,7 +4,7 @@
 
 gantt
 
-    title Project Schedule
+    title Project taxa og api
 
     dateFormat YYYY-MM-DD
 
