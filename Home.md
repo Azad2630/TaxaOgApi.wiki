@@ -21,7 +21,7 @@ gantt
     section Development
 
     Design : 2024-02-12, 1d
-    Implementation : 2024-02-13, 2d
+    Implementation - api : 2024-02-13, 2d
 
 
     section testing
