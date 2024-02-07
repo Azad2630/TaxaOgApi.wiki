@@ -14,7 +14,7 @@ gantt
 
     section Planning
 
-    Research : 2024-02-07, 3d
+    Research - api: 2024-02-07, 3d
 
  
 
@@ -23,9 +23,10 @@ gantt
     Design : 2024-02-12, 1d
     Implementation : 2024-02-13, 2d
 
+
     section testing
   
-    unit testing: 2024-02-15, 10d
+    unit testing - api: 2024-02-15, 10d
     integration : 2024-02-25, 3d
 
  
